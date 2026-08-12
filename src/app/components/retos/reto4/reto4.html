@@ -1,1 +1,9 @@
-<p>reto4 works!</p>
+<div class="reto-container">
+  <h2>Reto 4: Carrito de compras</h2>
+
+  @for (producto of productos; track producto.nombre) {
+    <p>{{ producto.nombre }}: ${{ producto.precio }} x {{ producto.cantidad }}</p>
+  }
+
+  <p>Total: ${{ total }}</p>
+</div>
