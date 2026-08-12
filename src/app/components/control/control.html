@@ -1,0 +1,21 @@
+
+<div class="buttons">
+  @for (reto of [1,2,3,4,5]; track $index) {
+        <button (click)="CambioReto(reto)">Reto {{reto}}</button>
+  }
+</div>
+<div>
+    @if (reto == 1) {
+        <app-reto1></app-reto1>
+    } @else if (reto == 2) {
+        <app-reto2></app-reto2>
+    } @else if (reto == 3) {
+        <app-reto3></app-reto3>
+    } @else if (reto == 4) {
+        <app-reto4></app-reto4>
+    } @else if (reto == 5){
+        <app-reto5></app-reto5>
+    } @else {
+        <h1>Reto no seleccionado</h1>
+    }
+</div> 
